@@ -45,6 +45,7 @@ window.TIER_CONFIG = {
     'https://i.imgur.com/pFMhO4o.jpeg',
     'https://i.imgur.com/xoG9Yt0.png',
     'https://i.imgur.com/irUNrtW.jpeg',
-    'https://i.imgur.com/xLWHIPp.jpeg'
+    'https://i.imgur.com/xLWHIPp.jpeg',
+    'https://i.imgur.com/zZOtAdS.png'
   ]
 };
